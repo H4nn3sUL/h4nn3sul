@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Hannes — building thoughtful tools</title>
+  <desc id="desc">A deep navy banner with a luminous blue and violet horizon and subtle stars.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset=".58" stop-color="#101b33"/>
+      <stop offset="1" stop-color="#21183e"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#6f89ff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#6f89ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#75d9ff" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#75d9ff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#b58aff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+  <ellipse cx="850" cy="210" rx="390" ry="220" fill="url(#glow)"/>
+  <g fill="#c8d8ff" opacity=".65">
+    <circle cx="87" cy="58" r="1.5"/><circle cx="224" cy="102" r="1"/><circle cx="405" cy="52" r="1.3"/>
+    <circle cx="546" cy="235" r="1"/><circle cx="675" cy="74" r="1.4"/><circle cx="752" cy="126" r="1"/>
+    <circle cx="1042" cy="58" r="1.2"/><circle cx="1110" cy="178" r="1.5"/><circle cx="970" cy="260" r="1"/>
+    <circle cx="342" cy="263" r="1.2"/><circle cx="1160" cy="94" r="1"/>
+  </g>
+  <path d="M0 248 C210 215 315 280 505 245 S825 201 1200 238" fill="none" stroke="url(#line)" stroke-width="1.4"/>
+  <path d="M0 262 C225 230 333 292 526 258 S844 216 1200 251" fill="none" stroke="#a78bfa" stroke-opacity=".22" stroke-width="1"/>
+  <g font-family="ui-sans-serif,Segoe UI,Arial,sans-serif">
+    <text x="76" y="130" fill="#f3f6ff" font-size="48" font-weight="700" letter-spacing="-1.5">Hannes</text>
+    <text x="78" y="173" fill="#b9c7e8" font-size="19" letter-spacing="2.2">SOFTWARE · AUDIO · CREATIVE PROJECTS</text>
+    <rect x="78" y="205" width="54" height="3" rx="1.5" fill="#7dd3fc"/>
+    <text x="147" y="212" fill="#c9d4eb" font-size="15">Small ideas, carefully built.</text>
+  </g>
+</svg>
