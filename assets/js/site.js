@@ -5,11 +5,11 @@
   const QUESTS = "h4nn3sul:quests";
   const moods = ["compiling", "retrying", "balancing", "tuning", "borrowing", "sliderbreak"];
   const eggLines = [
-    "der punkt war dekorativ.",
-    "immer noch dekorativ.",
+    "the dot was decorative.",
+    "still decorative.",
     "okay.",
     "sliderbreak.",
-    "die wolke kann warten. du offenbar nicht."
+    "die cloud kann warten."
   ];
 
   function resolved() {
