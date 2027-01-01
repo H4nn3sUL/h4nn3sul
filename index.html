@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>h4nn3sul — lokal, nativ, fertig</title>
+  <meta name="description" content="Local-first. Rust und Tauri, Chemie-Rabbit-Holes, Rhythm Games. Kleine Programme, die auf dem Rechner bleiben.">
+  <meta name="theme-color" content="#efeae1">
+  <link rel="canonical" href="https://h4nn3sul.github.io/h4nn3sul/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="h4nn3sul">
+  <meta property="og:title" content="h4nn3sul — lokal, nativ, fertig">
+  <meta property="og:description" content="Local-first. Rust und Tauri, Chemie-Rabbit-Holes, Rhythm Games.">
+  <meta property="og:url" content="https://h4nn3sul.github.io/h4nn3sul/">
+  <meta property="og:image" content="https://h4nn3sul.github.io/h4nn3sul/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("h4nn3sul:portfolio") || "system";
+        if (t === "system") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.content = t === "dark" ? "#0c0c0e" : "#efeae1";
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt</a>
+
+  <header class="nav-wrap">
+    <div class="nav glass">
+      <div class="nav__inner">
+        <a class="brand" href="#top" id="sigilLink">
+          <span class="sigil" aria-hidden="true">h<i></i></span>
+          h4nn3sul
+        </a>
+        <nav class="nav__links" aria-label="Abschnitte">
+          <a href="#prinzip">Prinzip</a>
+          <a href="#gebaut">Gebaut</a>
+          <a href="#quests">Quests</a>
+          <a href="#notizen">Notizen</a>
+        </nav>
+        <div class="nav__end">
+          <a class="pill" href="https://h4nn3sul.github.io/web-h4nn3sul/">Arbeitsplatz</a>
+          <button class="theme-btn" type="button" id="themeBtn" aria-label="Darstellung wechseln">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 1 1 9.5 4 7 7 0 0 0 20 14.5z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.5v1.8M12 18.7v1.8M3.5 12h1.8M18.7 12h1.8M6 6l1.3 1.3M16.7 16.7 18 18M18 6l-1.3 1.3M7.3 16.7 6 18"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap hero" id="top">
+      <div>
+        <p class="kicker">persönliches archiv · kein lebenslauf</p>
+        <h1 class="display">Lokal.<br>Nativ.<br><em>Fertig.</em></h1>
+        <p class="lede">Local-first. Rust und Tauri, Chemie-Rabbit-Holes, Rhythm Games. Kleine Programme, die auf dem Rechner bleiben — und ein Schreibtisch, der kein Konto will.</p>
+        <p class="aside">Ein Fenster ist kein Grund, Chromium mitzuschleppen.</p>
+        <div class="hero__actions">
+          <a class="btn btn--fill" href="#gebaut">Was existiert</a>
+          <a class="btn" href="https://github.com/H4nn3sUL">GitHub</a>
+          <a class="btn" href="https://h4nn3sul.github.io/web-h4nn3sul/chemistry.html">Chemie-Labor</a>
+        </div>
+      </div>
+
+      <aside class="term glass" aria-label="Status">
+        <div class="term__bar"><i></i><i></i><i></i><em>status.yaml</em></div>
+        <dl class="yaml">
+          <div><dt>handle</dt><dd>H4nn3sUL</dd></div>
+          <div><dt>osu</dt><dd>LG_501</dd></div>
+          <div><dt>stack</dt><dd>rust, tauri, kotlin</dd></div>
+          <div><dt>modus</dt><dd>local-first</dd></div>
+          <div><dt>mood</dt><dd><button class="mood" type="button" id="mood" aria-label="Stimmung wechseln">compiling</button></dd></div>
+          <div><dt>prinzip</dt><dd>native · ursachen · first</dd></div>
+          <div><dt>quests</dt><dd>osu, gitarre, chemie, audio</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="ticker">
+      <p class="ticker__line">Die Cloud kann warten <b>·</b> wenn es kompiliert, war der Abend nicht umsonst <b>·</b> Ausbeute über 100 % ist ein Geruch <b>·</b> der Slider war da</p>
+    </div>
+
+    <section class="section wrap" id="prinzip" aria-labelledby="prinzipTitle">
+      <div class="section__head">
+        <h2 id="prinzipTitle">Drei Regeln.<br>Kein Manifest.</h2>
+        <p class="section__note">Anti-Bloat, in einem Satz pro Karte. Der Rest ist Geschmack.</p>
+      </div>
+      <div class="principles">
+        <article class="principle glass">
+          <span class="principle__n">01</span>
+          <h3>Native statt Electron</h3>
+          <p>Rust, Tauri, was das System schon kann. Keine zweite Browser-Runtime, nur weil ein Fenster her muss.</p>
+          <em>Chromium ist kein Feature.</em>
+        </article>
+        <article class="principle glass">
+          <span class="principle__n">02</span>
+          <h3>Ursachen fixen</h3>
+          <p>Die Warnung wegklicken ist kein Fix. Erst die Ursache, dann der Hebel. Auch wenn der Hebel später kommt.</p>
+          <em>Ignorieren ist auch eine Entscheidung. Eine schlechte.</em>
+        </article>
+        <article class="principle glass">
+          <span class="principle__n">03</span>
+          <h3>First principles</h3>
+          <p>Erst verstehen, was die Sache eigentlich tut. Die Library darf danach kommen, nicht davor.</p>
+          <em>Wenn du es nicht erklären kannst, baust du es noch nicht.</em>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="gebaut" aria-labelledby="gebautTitle">
+      <div class="section__head">
+        <h2 id="gebautTitle">Was wirklich<br>existiert.</h2>
+        <p class="section__note">Keine Roadmap-Nebelkerzen. Was verlinkt ist, lässt sich öffnen.</p>
+      </div>
+      <div class="bento">
+        <a class="card card--feature glass" href="https://h4nn3sul.github.io/web-h4nn3sul/">
+          <div class="card__top"><span class="tag">browser · lokal</span><span class="tag">offen</span></div>
+          <h3>Arbeitsplatz</h3>
+          <p>Nachrichten, Märkte, Mathe, Chemie, Alltag. Alles im Browser, nichts in einem Konto. Der Timer lügt nicht.</p>
+          <ul class="desk">
+            <li><span>01</span> Nachrichten, ohne Feed-Theater</li>
+            <li><span>02</span> Märkte, wenn man sie wirklich wissen will</li>
+            <li><span>03</span> Mathe-Labor, inklusive der unangenehmen Fälle</li>
+            <li><span>04</span> Chemie, mit Periodensystem und ohne Ausrede</li>
+            <li><span>05</span> Aufgaben, Fokus, Notizen — lokal, punkt.</li>
+          </ul>
+          <span class="card__go">Schreibtisch öffnen →</span>
+        </a>
+
+        <a class="card glass" href="https://github.com/H4nn3sUL/Sheet2MIDI">
+          <div class="card__top"><span class="tag">rust · v2.0.0</span></div>
+          <h3>Sheet2MIDI</h3>
+          <p>Noten werden MIDI. Die Exe bleibt klein. Scans dürfen Audiveris fragen, MusicXML darf nativ kommen.</p>
+          <span class="card__go">Repo →</span>
+        </a>
+
+        <a class="card glass" href="https://github.com/H4nn3sUL/OsuLens">
+          <div class="card__top"><span class="tag">rust · v0.2.0</span></div>
+          <h3>OsuLens</h3>
+          <p>osu!lazer-Bibliothek, nur lesen. Ein Museum mit Approach Rate. Anfassen ist nicht der Punkt.</p>
+          <span class="card__go">Repo →</span>
+        </a>
+
+        <a class="card glass" href="https://github.com/H4nn3sUL/Installyr">
+          <div class="card__top"><span class="tag">rust · tauri · v0.1.0</span></div>
+          <h3>Installyr</h3>
+          <p>Was unter Windows installiert ist, als Snapshot. Noch kein Deinstallierer. Erst die Wahrheit, dann der Hebel.</p>
+          <span class="card__go">Repo →</span>
+        </a>
+
+        <a class="card glass" href="https://github.com/H4nn3sUL/EarGuard">
+          <div class="card__top"><span class="tag">rust · wasapi · kein release</span></div>
+          <h3>EarGuard</h3>
+          <p>Pegel, lokal, bevor er unangenehm wird. Noch ohne Release. Das ist Absicht, bis es stimmt.</p>
+          <span class="card__go">Repo →</span>
+        </a>
+
+        <a class="card glass" href="https://github.com/H4nn3sUL/EchoClip">
+          <div class="card__top"><span class="tag">kotlin · v1.1.0</span></div>
+          <h3>EchoClip</h3>
+          <p>Sechzig Sekunden zurück, offline, auf dem Telefon. Für den Satz, der gerade weg war.</p>
+          <span class="card__go">Repo →</span>
+        </a>
+
+        <a class="card glass" href="https://github.com/H4nn3sUL/opencode-free-quota-gauge">
+          <div class="card__top"><span class="tag">javascript</span></div>
+          <h3>Kontingent</h3>
+          <p>Wie viel vom freien Kontingent heute noch da ist. Geschätzt aus dem, was lokal passiert ist. Nicht geraten.</p>
+          <span class="card__go">Repo →</span>
+        </a>
+      </div>
+      <a class="fork glass" href="https://github.com/H4nn3sUL/mchose-rs">
+        <span><strong>mchose-rs</strong> — Mäuse, inoffiziell, in Rust. Der ursprüngliche Treiber war Windows-only. Der Port nicht. Kein Produkt von mir, ein Port.</span>
+        <span>Fork →</span>
+      </a>
+    </section>
+
+    <section class="section wrap" id="quests" aria-labelledby="questTitle">
+      <div class="section__head">
+        <h2 id="questTitle">Nebenbei.<br>Aber nicht nebenbei.</h2>
+        <p class="section__note">Ankreuzen ist lokal und folgenlos. Niemand sieht das. Auch nicht ich, auf einem anderen Rechner.</p>
+      </div>
+      <div class="quests">
+        <button class="quest" type="button" data-quest="osu" aria-pressed="false">
+          <span class="quest__n">01</span>
+          <span>
+            <h3>osu!lazer <span class="who">LG_501</span></h3>
+            <p>Der Slider war da. Ich nicht. Hidden ist kein Mod, das ist eine Haltung. <a href="https://osu.ppy.sh/users/LG_501">Profil</a></p>
+          </span>
+          <span class="check" aria-hidden="true">✓</span>
+        </button>
+        <button class="quest" type="button" data-quest="guitar" aria-pressed="false">
+          <span class="quest__n">02</span>
+          <span>
+            <h3>Gitarre <span class="who">Grunge · J-Rock · Fusion</span></h3>
+            <p>Der Chorus ist die Persönlichkeit. Der Verzerrer ist die Meinung. Um eins klingt alles besser, als es ist.</p>
+          </span>
+          <span class="check" aria-hidden="true">✓</span>
+        </button>
+        <button class="quest" type="button" data-quest="chem" aria-pressed="false">
+          <span class="quest__n">03</span>
+          <span>
+            <h3>Chemie <span class="who">Rabbit-Hole</span></h3>
+            <p>Ausbeute über 100 % ist kein Erfolg, das ist ein Geruch. Signifikante Stellen, insignifikante Nacht. <a href="https://h4nn3sul.github.io/web-h4nn3sul/chemistry.html">Labor</a></p>
+          </span>
+          <span class="check" aria-hidden="true">✓</span>
+        </button>
+        <button class="quest" type="button" data-quest="audio" aria-pressed="false">
+          <span class="quest__n">04</span>
+          <span>
+            <h3>Audio &amp; System <span class="who">Tweaks</span></h3>
+            <p>Ursache zuerst. Treiber später. Electron nie. <a href="https://github.com/H4nn3sUL/EarGuard">EarGuard</a> hört zu, <a href="https://github.com/H4nn3sUL/Installyr">Installyr</a> schreibt auf, was da ist.</p>
+          </span>
+          <span class="check" aria-hidden="true">✓</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section wrap" id="notizen" aria-labelledby="notesTitle">
+      <div class="notes">
+        <div class="note-intro glass">
+          <p class="kicker" id="notesTitle">lab notes</p>
+          <h2 style="font-family:var(--font-serif);font-weight:400;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.03em;line-height:.95;margin:.2rem 0 0">Notizen.<br>Keine Biografie.</h2>
+          <p>Stimme, kein Lebenslauf. Was hier steht, ist Haltung. Nicht Herkunft.</p>
+        </div>
+        <div class="note-list">
+          <blockquote class="note glass">Molmasse von Koffein steht. Die von Schlaf nicht.<span>chemie</span></blockquote>
+          <blockquote class="note glass">Wenn es kompiliert, war der Abend nicht umsonst.<span>rust</span></blockquote>
+          <blockquote class="note glass">Der Borrow Checker hat meistens recht. Nervig, aber korrekt.<span>first principles</span></blockquote>
+          <blockquote class="note glass">Die Cloud kann warten. Der Satz, den man gerade verpasst hat, nicht.<span>echoclip</span></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="quietTitle">
+      <div class="quiet glass">
+        <div>
+          <h2 id="quietTitle">Absichtlich nicht.</h2>
+          <p>Wohnort, Schule, Geburtsdatum, Klarnamen, Hardware-Teileliste. Steht hier nicht. Das ist Absicht, kein Versehen und kein Geheimnis, das man erraten soll.</p>
+          <p class="egg" id="egg" aria-live="polite"></p>
+        </div>
+        <a class="btn btn--fill" href="https://h4nn3sul.github.io/web-h4nn3sul/">Zum Schreibtisch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>h4nn3sul · lokal gedacht</span>
+      <nav aria-label="Fuß">
+        <a href="https://github.com/H4nn3sUL">GitHub</a>
+        <a href="https://h4nn3sul.github.io/web-h4nn3sul/">Arbeitsplatz</a>
+        <a href="https://osu.ppy.sh/users/LG_501">LG_501</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nicht da · h4nn3sul</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("h4nn3sul:portfolio") || "system";
+        if (t === "system") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = "light"; }
+    })();
+  </script>
+</head>
+<body>
+  <main class="wrap" style="padding:18vh 0 8vh">
+    <p class="kicker">404</p>
+    <h1 class="display" style="font-size:clamp(4rem,12vw,7rem)">Nicht<br><em>da.</em></h1>
+    <p class="aside">Die Seite nicht. Der Slider vielleicht schon.</p>
+    <div class="hero__actions">
+      <a class="btn btn--fill" href="index.html">Zurück</a>
+      <a class="btn" href="https://h4nn3sul.github.io/web-h4nn3sul/">Arbeitsplatz</a>
+    </div>
+  </main>
+</body>
+</html>
